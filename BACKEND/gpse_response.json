@@ -1,0 +1,624 @@
+{
+    "kind": "customsearch#search",
+    "url": {
+        "type": "application/json",
+        "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+    },
+    "queries": {
+        "request": [
+            {
+                "title": "Google Custom Search - site:linkedin.com/in Education Teaching Assistant AND INDIA",
+                "totalResults": "8000000",
+                "searchTerms": "site:linkedin.com/in Education Teaching Assistant AND INDIA",
+                "count": 10,
+                "startIndex": 1,
+                "inputEncoding": "utf8",
+                "outputEncoding": "utf8",
+                "safe": "off",
+                "cx": "f0fa96cfbc5bd4b24"
+            }
+        ],
+        "nextPage": [
+            {
+                "title": "Google Custom Search - site:linkedin.com/in Education Teaching Assistant AND INDIA",
+                "totalResults": "8000000",
+                "searchTerms": "site:linkedin.com/in Education Teaching Assistant AND INDIA",
+                "count": 10,
+                "startIndex": 11,
+                "inputEncoding": "utf8",
+                "outputEncoding": "utf8",
+                "safe": "off",
+                "cx": "f0fa96cfbc5bd4b24"
+            }
+        ]
+    },
+    "context": {
+        "title": "rod"
+    },
+    "searchInformation": {
+        "searchTime": 0.735993,
+        "formattedSearchTime": "0.74",
+        "totalResults": "8000000",
+        "formattedTotalResults": "8,000,000"
+    },
+    "items": [
+        {
+            "kind": "customsearch#result",
+            "title": "Samuel Silverstein - Fulbright English Teaching Assistant - United ...",
+            "htmlTitle": "Samuel Silverstein - Fulbright English <b>Teaching Assistant</b> - United ...",
+            "link": "https://www.linkedin.com/in/samuel-silverstein-853269186",
+            "displayLink": "www.linkedin.com",
+            "snippet": "Samuel Silverstein. Education and Volunteer Program Coordinator at Americorps ACCESS Program and the Center for New North Carolinians. United States-India\u00a0...",
+            "htmlSnippet": "Samuel Silverstein. <b>Education</b> and Volunteer Program Coordinator at Americorps ACCESS Program and the Center for New North Carolinians. United States-<b>India</b>&nbsp;...",
+            "formattedUrl": "https://www.linkedin.com/in/samuel-silverstein-853269186",
+            "htmlFormattedUrl": "https://www.linkedin.com/in/samuel-silverstein-853269186",
+            "pagemap": {
+                "metatags": [
+                    {
+                        "og:image": "https://media.licdn.com/dms/image/v2/C4E03AQEiu-xSu_lb6g/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1587566369369?e=2147483647&v=beta&t=ssJn-ZWjjE6LCIgRQ2aqjafUixDbiP4EuiWfGRDao2Y",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://www.linkedin.com/in/samuel-silverstein-853269186",
+                        "og:description": "Education and Volunteer Program Coordinator at Americorps ACCESS Program and the Center for New North Carolinians \u00b7 I&#39;m originally from North Carolina, but my concerns are global. I see education as a great hope in building connections between people and cultivating a more equal society. My background in the humanities informed my experience as a teacher in intercultural settings. Right out of college I taught for a year under the Fulbright ETA program in North India and used my Hindi knowledge to teach spoken English. I learned to manage large classrooms, and build professional relationships across cultural differences.\n\nNow I run an after-school tutoring program for immigrant and refugee children in my hometown, Greensboro, NC. As a member of the AmeriCorps ACCESS program and a partner with UNCG&#39;s Center for New North Carolinians, I&#39;m part of team that works to improve the quality of life of immigrants. In a small community center, I am leading a program that provides educational support to chi",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/d024ltvhynt7j1oct8ctk47np",
+                        "twitter:image": "https://media.licdn.com/dms/image/v2/C4E03AQEiu-xSu_lb6g/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1587566369369?e=2147483647&v=beta&t=ssJn-ZWjjE6LCIgRQ2aqjafUixDbiP4EuiWfGRDao2Y",
+                        "profile:last_name": "Silverstein",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Samuel",
+                        "og:type": "profile",
+                        "twitter:title": "Samuel Silverstein - Fulbright English Teaching Assistant - United States-India Educational Foundation (USIEF), New Delhi | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Samuel Silverstein - Fulbright English Teaching Assistant - United States-India Educational Foundation (USIEF), New Delhi | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://www.linkedin.com/in/samuel-silverstein-853269186",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "Education and Volunteer Program Coordinator at Americorps ACCESS Program and the Center for New North Carolinians \u00b7 I&#39;m originally from North Carolina, but my concerns are global. I see education as a great hope in building connections between people and cultivating a more equal society. My background in the humanities informed my experience as a teacher in intercultural settings. Right out of college I taught for a year under the Fulbright ETA program in North India and used my Hindi knowledge to teach spoken English. I learned to manage large classrooms, and build professional relationships across cultural differences.\n\nNow I run an after-school tutoring program for immigrant and refugee children in my hometown, Greensboro, NC. As a member of the AmeriCorps ACCESS program and a partner with UNCG&#39;s Center for New North Carolinians, I&#39;m part of team that works to improve the quality of life of immigrants. In a small community center, I am leading a program that provides educational support to chi",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/ev3rrqp7pxz92prstldrycla5",
+                        "og:url": "https://www.linkedin.com/in/samuel-silverstein-853269186",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "Person": [
+                    {}
+                ]
+            }
+        },
+        {
+            "kind": "customsearch#result",
+            "title": "Aditya Rajmane - Doctoral Research Scholar and Teaching ...",
+            "htmlTitle": "Aditya Rajmane - Doctoral Research Scholar and <b>Teaching</b> ...",
+            "link": "https://in.linkedin.com/in/adityarajmane",
+            "displayLink": "in.linkedin.com",
+            "snippet": "... Education: Indian Institute of Technology, Bombay \u00b7 Location: Mumbai \u00b7 500 ... Doctoral Research Scholar and Teaching Assistant, Educational Technology.",
+            "htmlSnippet": "... <b>Education</b>: <b>Indian</b> Institute of Technology, Bombay \u00b7 Location: Mumbai \u00b7 500 ... Doctoral Research Scholar and <b>Teaching Assistant</b>, <b>Educational</b> Technology.",
+            "formattedUrl": "https://in.linkedin.com/in/adityarajmane",
+            "htmlFormattedUrl": "https://in.linkedin.com/in/adityarajmane",
+            "pagemap": {
+                "cse_thumbnail": [
+                    {
+                        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRfN22wVG8tLzjjfEh2GMs51uy5Oyn00OYLz6jOpcKHcIzuY7GouTH2sOv&s",
+                        "width": "200",
+                        "height": "200"
+                    }
+                ],
+                "metatags": [
+                    {
+                        "og:image": "https://media.licdn.com/dms/image/v2/D4D03AQH7n7Z5IWMhbg/profile-displayphoto-shrink_200_200/B4DZO9_mjSGgAY-/0/1734059388840?e=2147483647&v=beta&t=ZNJvAMj28ZJlJJBfoJCiALhpkHDuG1Unrj9qzt1FnaM",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://in.linkedin.com/in/adityarajmane",
+                        "og:description": "Doctoral Student in Educational Technology @IIT Bombay | AI Education Researcher | NYU \u201816 | Clarkson \u201820 \u00b7 Experience: Indian Institute of Technology, Bombay \u00b7 Education: Indian Institute of Technology, Bombay \u00b7 Location: Mumbai \u00b7 500+ connections on LinkedIn. View Aditya Rajmane\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/cx1lliooyx2mt58pbjo4d4t6e",
+                        "twitter:image": "https://media.licdn.com/dms/image/v2/D4D03AQH7n7Z5IWMhbg/profile-displayphoto-shrink_200_200/B4DZO9_mjSGgAY-/0/1734059388840?e=2147483647&v=beta&t=ZNJvAMj28ZJlJJBfoJCiALhpkHDuG1Unrj9qzt1FnaM",
+                        "profile:last_name": "Rajmane",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Aditya",
+                        "og:type": "profile",
+                        "twitter:title": "Aditya Rajmane - Doctoral Research Scholar and Teaching Assistant, Educational Technology - Indian Institute of Technology, Bombay | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Aditya Rajmane - Doctoral Research Scholar and Teaching Assistant, Educational Technology - Indian Institute of Technology, Bombay | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://in.linkedin.com/in/adityarajmane",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "Doctoral Student in Educational Technology @IIT Bombay | AI Education Researcher | NYU \u201816 | Clarkson \u201820 \u00b7 Experience: Indian Institute of Technology, Bombay \u00b7 Education: Indian Institute of Technology, Bombay \u00b7 Location: Mumbai \u00b7 500+ connections on LinkedIn. View Aditya Rajmane\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/4z28ov3akhnpdu4wp0jesv54h",
+                        "og:url": "https://in.linkedin.com/in/adityarajmane",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "cse_image": [
+                    {
+                        "src": "https://media.licdn.com/dms/image/v2/D4D03AQH7n7Z5IWMhbg/profile-displayphoto-shrink_200_200/B4DZO9_mjSGgAY-/0/1734059388840?e=2147483647&v=beta&t=ZNJvAMj28ZJlJJBfoJCiALhpkHDuG1Unrj9qzt1FnaM"
+                    }
+                ],
+                "Person": [
+                    {}
+                ]
+            }
+        },
+        {
+            "kind": "customsearch#result",
+            "title": "Joyjit Kundu - Teaching Assistant - Indian Institute of Science ...",
+            "htmlTitle": "Joyjit Kundu - <b>Teaching Assistant</b> - <b>Indian</b> Institute of Science ...",
+            "link": "https://in.linkedin.com/in/joyjit-kundu-9749a8212",
+            "displayLink": "in.linkedin.com",
+            "snippet": "Joyjit Kundu. Chemical Biologist. Indian Institute of Science Education & Research (IISER), Kolkata Indian Institute of Science Education & Research (\u00a0...",
+            "htmlSnippet": "Joyjit Kundu. Chemical Biologist. <b>Indian</b> Institute of Science <b>Education</b> &amp; Research (IISER), Kolkata <b>Indian</b> Institute of Science <b>Education</b> &amp; Research (&nbsp;...",
+            "formattedUrl": "https://in.linkedin.com/in/joyjit-kundu-9749a8212",
+            "htmlFormattedUrl": "https://in.linkedin.com/in/joyjit-kundu-9749a8212",
+            "pagemap": {
+                "cse_thumbnail": [
+                    {
+                        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpEnMCOR-ytx0ZXHO2rgJlezc4CfXm5iHZMEjL8fSfOciDiTG4CU0Uc8QO&s",
+                        "width": "225",
+                        "height": "225"
+                    }
+                ],
+                "ProfilePage": [
+                    {}
+                ],
+                "metatags": [
+                    {
+                        "og:image": "https://static.licdn.com/aero-v1/sc/h/1c5u578iilxfi4m4dvc4q810q",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://in.linkedin.com/in/joyjit-kundu-9749a8212",
+                        "og:description": "Chemical Biologist \u00b7 Myself Joyjit, an enthusiastic Chemical biologist from IISER Kolkata @ 20MS.\nMy research interests mainly in chemistry. I am very much wonder how the Chemistry perfectly fixed in every Biological Process this can be said Chemistry and Biology are linked very much and meet at an point. \nNot only the Biology it has also links with Physics. But I am interested in exploring the Biology linked Chemistry. Now I am able to Drug Synthesis based on porphyrin rings. So, there is some probability of that this types of drug shows Antibacterial, AntiViral types of work.\n So I think being an BS-MS Student knowledge is more important than lab work because if I know more then I should easily apply it into Laboratory. Interesting fact is my aim to do something which is eco-friendly or it can help to improve the lifestyle of human civilization. \u00b7 Experience: Indian Institute of Science Education &amp; Research (IISER), Kolkata \u00b7 Education: Indian Institute of Science Education &amp; Research (IISER), Ko",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/cx1lliooyx2mt58pbjo4d4t6e",
+                        "twitter:image": "https://static.licdn.com/aero-v1/sc/h/1c5u578iilxfi4m4dvc4q810q",
+                        "profile:last_name": "Kundu",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Joyjit",
+                        "og:type": "profile",
+                        "twitter:title": "Joyjit Kundu - Teaching Assistant - Indian Institute of Science Education &amp; Research (IISER), Kolkata | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Joyjit Kundu - Teaching Assistant - Indian Institute of Science Education &amp; Research (IISER), Kolkata | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://in.linkedin.com/in/joyjit-kundu-9749a8212",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "Chemical Biologist \u00b7 Myself Joyjit, an enthusiastic Chemical biologist from IISER Kolkata @ 20MS.\nMy research interests mainly in chemistry. I am very much wonder how the Chemistry perfectly fixed in every Biological Process this can be said Chemistry and Biology are linked very much and meet at an point. \nNot only the Biology it has also links with Physics. But I am interested in exploring the Biology linked Chemistry. Now I am able to Drug Synthesis based on porphyrin rings. So, there is some probability of that this types of drug shows Antibacterial, AntiViral types of work.\n So I think being an BS-MS Student knowledge is more important than lab work because if I know more then I should easily apply it into Laboratory. Interesting fact is my aim to do something which is eco-friendly or it can help to improve the lifestyle of human civilization. \u00b7 Experience: Indian Institute of Science Education &amp; Research (IISER), Kolkata \u00b7 Education: Indian Institute of Science Education &amp; Research (IISER), Ko",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/4z28ov3akhnpdu4wp0jesv54h",
+                        "og:url": "https://in.linkedin.com/in/joyjit-kundu-9749a8212",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "cse_image": [
+                    {
+                        "src": "https://static.licdn.com/aero-v1/sc/h/1c5u578iilxfi4m4dvc4q810q"
+                    }
+                ]
+            }
+        },
+        {
+            "kind": "customsearch#result",
+            "title": "Saeeda Shaikh - Teaching Assistant - NES International School ...",
+            "htmlTitle": "Saeeda Shaikh - <b>Teaching Assistant</b> - NES International <b>School</b> ...",
+            "link": "https://in.linkedin.com/in/saeeda-shaikh-0769201b2",
+            "displayLink": "in.linkedin.com",
+            "snippet": "Teaching Assistant in New Horizon International School Mumbai. NES International School Mumbai Vivek Vidyalaya & Junior College - India. Mumbai, Maharashtra,\u00a0...",
+            "htmlSnippet": "<b>Teaching Assistant</b> in New Horizon International <b>School</b> Mumbai. NES International <b>School</b> Mumbai Vivek Vidyalaya &amp; Junior College - <b>India</b>. Mumbai, Maharashtra,&nbsp;...",
+            "formattedUrl": "https://in.linkedin.com/in/saeeda-shaikh-0769201b2",
+            "htmlFormattedUrl": "https://in.linkedin.com/in/saeeda-shaikh-0769201b2",
+            "pagemap": {
+                "cse_thumbnail": [
+                    {
+                        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvXYvBytbjwEbfGRKyigdx9CoTrGc5m21NwTupiAyzHUjCMQYFhSXv4wQ&s",
+                        "width": "200",
+                        "height": "200"
+                    }
+                ],
+                "ProfilePage": [
+                    {}
+                ],
+                "metatags": [
+                    {
+                        "og:image": "https://media.licdn.com/dms/image/v2/D4D03AQESK7NIlZEyew/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1726837233574?e=2147483647&v=beta&t=t268qGScc6FI4JJS94Cq_OfF4C-KOIGhy9KSu_gMKj8",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://in.linkedin.com/in/saeeda-shaikh-0769201b2",
+                        "og:description": "Teaching Assistant in New Horizon International School Mumbai \u00b7 21 years of teaching experience in educational field.I just wants to say that.as a teacher I found it out that every child is unique.They are good in some skills.some are good in reading memorizing, sports so teacher should support the students in find out his talent.and build confidence in every student make sure our teaching should be interesting to learn with fun.Not to do like I want to complete my syllabus . and don&#39;t compare students.   Saeeda is good in  teaching.As  I know today&#39;s learning pattern.As I know student only understand learning by doing.A child only remember a  verbal lesson for only 5to 6 hours.A audio visual he remembers for two or three weeks.But learning by doing he remembers for his life time.For me teaching is not a business to earn.I am teaching because IIike to teach.Iam  good in public speaking and leadership skills.I  am big dreamer to be a successful  person and as I know when my students get success in the",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/cx1lliooyx2mt58pbjo4d4t6e",
+                        "twitter:image": "https://media.licdn.com/dms/image/v2/D4D03AQESK7NIlZEyew/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1726837233574?e=2147483647&v=beta&t=t268qGScc6FI4JJS94Cq_OfF4C-KOIGhy9KSu_gMKj8",
+                        "profile:last_name": "Shaikh",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Saeeda",
+                        "og:type": "profile",
+                        "twitter:title": "Saeeda Shaikh - Teaching Assistant - NES International School Mumbai | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Saeeda Shaikh - Teaching Assistant - NES International School Mumbai | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://in.linkedin.com/in/saeeda-shaikh-0769201b2",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "Teaching Assistant in New Horizon International School Mumbai \u00b7 21 years of teaching experience in educational field.I just wants to say that.as a teacher I found it out that every child is unique.They are good in some skills.some are good in reading memorizing, sports so teacher should support the students in find out his talent.and build confidence in every student make sure our teaching should be interesting to learn with fun.Not to do like I want to complete my syllabus . and don&#39;t compare students.   Saeeda is good in  teaching.As  I know today&#39;s learning pattern.As I know student only understand learning by doing.A child only remember a  verbal lesson for only 5to 6 hours.A audio visual he remembers for two or three weeks.But learning by doing he remembers for his life time.For me teaching is not a business to earn.I am teaching because IIike to teach.Iam  good in public speaking and leadership skills.I  am big dreamer to be a successful  person and as I know when my students get success in the",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/4z28ov3akhnpdu4wp0jesv54h",
+                        "og:url": "https://in.linkedin.com/in/saeeda-shaikh-0769201b2",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "cse_image": [
+                    {
+                        "src": "https://media.licdn.com/dms/image/v2/D4D03AQESK7NIlZEyew/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1726837233574?e=2147483647&v=beta&t=t268qGScc6FI4JJS94Cq_OfF4C-KOIGhy9KSu_gMKj8"
+                    }
+                ]
+            }
+        },
+        {
+            "kind": "customsearch#result",
+            "title": "Joanna Bastian - Teaching Assistant - upGrad Enterprise | LinkedIn",
+            "htmlTitle": "Joanna Bastian - <b>Teaching Assistant</b> - upGrad Enterprise | LinkedIn",
+            "link": "https://in.linkedin.com/in/joannabastian",
+            "displayLink": "in.linkedin.com",
+            "snippet": "... Education: I.G.N.O.U \u00b7 Location: India \u00b7 155 connections on LinkedIn. View Joanna Bastian's profile on LinkedIn, a professional community of 1 billion members.",
+            "htmlSnippet": "... <b>Education</b>: I.G.N.O.U \u00b7 Location: <b>India</b> \u00b7 155 connections on LinkedIn. View Joanna Bastian&#39;s profile on LinkedIn, a professional community of 1 billion members.",
+            "formattedUrl": "https://in.linkedin.com/in/joannabastian",
+            "htmlFormattedUrl": "https://in.linkedin.com/in/joannabastian",
+            "pagemap": {
+                "cse_thumbnail": [
+                    {
+                        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0TELvgI6mTz5Hqk_eyr6w-hUvvSZ9c0k1VP9Znqksd51e1qwawXSkGrA&s",
+                        "width": "200",
+                        "height": "200"
+                    }
+                ],
+                "ProfilePage": [
+                    {}
+                ],
+                "metatags": [
+                    {
+                        "og:image": "https://media.licdn.com/dms/image/v2/C5603AQH0wZ4N-SXwkQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1517617819022?e=2147483647&v=beta&t=dN9FhJyZ5wGfcsHvuUqNQOMmX53W9EBi0cEbTK8Pvno",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://in.linkedin.com/in/joannabastian",
+                        "og:description": "Excellent Empathic Communication and Listening skills / Aspiring Counselor / Psychology &amp; Language Enthusiast / Language Trainer \u00b7 Experience: upGrad Enterprise \u00b7 Education: I.G.N.O.U \u00b7 Location: India \u00b7 155 connections on LinkedIn. View Joanna Bastian\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/d024ltvhynt7j1oct8ctk47np",
+                        "twitter:image": "https://media.licdn.com/dms/image/v2/C5603AQH0wZ4N-SXwkQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1517617819022?e=2147483647&v=beta&t=dN9FhJyZ5wGfcsHvuUqNQOMmX53W9EBi0cEbTK8Pvno",
+                        "profile:last_name": "Bastian",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Joanna",
+                        "og:type": "profile",
+                        "twitter:title": "Joanna Bastian - Teaching Assistant - upGrad Enterprise | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Joanna Bastian - Teaching Assistant - upGrad Enterprise | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://in.linkedin.com/in/joannabastian",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "Excellent Empathic Communication and Listening skills / Aspiring Counselor / Psychology &amp; Language Enthusiast / Language Trainer \u00b7 Experience: upGrad Enterprise \u00b7 Education: I.G.N.O.U \u00b7 Location: India \u00b7 155 connections on LinkedIn. View Joanna Bastian\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/ev3rrqp7pxz92prstldrycla5",
+                        "og:url": "https://in.linkedin.com/in/joannabastian",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "cse_image": [
+                    {
+                        "src": "https://media.licdn.com/dms/image/v2/C5603AQH0wZ4N-SXwkQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1517617819022?e=2147483647&v=beta&t=dN9FhJyZ5wGfcsHvuUqNQOMmX53W9EBi0cEbTK8Pvno"
+                    }
+                ]
+            }
+        },
+        {
+            "kind": "customsearch#result",
+            "title": "Julie Huish - Teaching Assistant - CER Education Recruitment ...",
+            "htmlTitle": "Julie Huish - <b>Teaching Assistant</b> - CER <b>Education</b> Recruitment ...",
+            "link": "https://uk.linkedin.com/in/julie-huish-1aa518a9",
+            "displayLink": "uk.linkedin.com",
+            "snippet": "Many years experience in the UK and overseas. I have worked in mainstream primary schools in the Uk and in the gulf, and volunteered in India in a nursery\u00a0...",
+            "htmlSnippet": "Many years experience in the UK and overseas. I have worked in mainstream primary schools in the Uk and in the gulf, and volunteered in <b>India</b> in a nursery&nbsp;...",
+            "formattedUrl": "https://uk.linkedin.com/in/julie-huish-1aa518a9",
+            "htmlFormattedUrl": "https://uk.linkedin.com/in/julie-huish-1aa518a9",
+            "pagemap": {
+                "cse_thumbnail": [
+                    {
+                        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTpn-bXH0Id65uq3-IjuYM0fqm2HKOw5VxIULs78k82vqcFhyLJTVYEGAP&s",
+                        "width": "200",
+                        "height": "200"
+                    }
+                ],
+                "ProfilePage": [
+                    {}
+                ],
+                "metatags": [
+                    {
+                        "og:image": "https://media.licdn.com/dms/image/v2/D4E03AQGFNd4AUgPfbA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1709413891146?e=2147483647&v=beta&t=-nYTY_m8ddRb7yh3p9JgaotU2rP-0n3cTYvZlipp0g0",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://uk.linkedin.com/in/julie-huish-1aa518a9",
+                        "og:description": "Teaching Assistant  \u00b7 Many years experience in the U.K. and overseas. I have worked in mainstream primary schools in the Uk and in the gulf, and volunteered in India in a nursery class. I have worked in KS1 and early years. I am currently doing supply in a SEND school in their secondary department, but I have have done 6th form and primary as well.  \u00b7 Experience: CER Education Recruitment \u00b7 Education: Qatar skills academy \u00b7 Location: Morpeth \u00b7 147 connections on LinkedIn. View Julie Huish\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/coquaw2cudxs4ux1s51aesui5",
+                        "twitter:image": "https://media.licdn.com/dms/image/v2/D4E03AQGFNd4AUgPfbA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1709413891146?e=2147483647&v=beta&t=-nYTY_m8ddRb7yh3p9JgaotU2rP-0n3cTYvZlipp0g0",
+                        "profile:last_name": "Huish",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Julie",
+                        "og:type": "profile",
+                        "twitter:title": "Julie Huish - Teaching Assistant - CER Education Recruitment | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Julie Huish - Teaching Assistant - CER Education Recruitment | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://uk.linkedin.com/in/julie-huish-1aa518a9",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "Teaching Assistant  \u00b7 Many years experience in the U.K. and overseas. I have worked in mainstream primary schools in the Uk and in the gulf, and volunteered in India in a nursery class. I have worked in KS1 and early years. I am currently doing supply in a SEND school in their secondary department, but I have have done 6th form and primary as well.  \u00b7 Experience: CER Education Recruitment \u00b7 Education: Qatar skills academy \u00b7 Location: Morpeth \u00b7 147 connections on LinkedIn. View Julie Huish\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/3kbmdc33ogmpo0bs8dolr9yre",
+                        "og:url": "https://uk.linkedin.com/in/julie-huish-1aa518a9",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "cse_image": [
+                    {
+                        "src": "https://media.licdn.com/dms/image/v2/D4E03AQGFNd4AUgPfbA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1709413891146?e=2147483647&v=beta&t=-nYTY_m8ddRb7yh3p9JgaotU2rP-0n3cTYvZlipp0g0"
+                    }
+                ]
+            }
+        },
+        {
+            "kind": "customsearch#result",
+            "title": "Shabnoor Shaikh - Teaching Assistant - Theresa High School ...",
+            "htmlTitle": "Shabnoor Shaikh - <b>Teaching Assistant</b> - Theresa High <b>School</b> ...",
+            "link": "https://in.linkedin.com/in/shabnoor-shaikh-080502226",
+            "displayLink": "in.linkedin.com",
+            "snippet": "Perfusionist \u00b7 Worked as a Assistant-Teacher for Academic Year 2016 to 2018 in A.I.E.S (All India Education Society High School) Ghatkopar (Asalpha) in\u00a0...",
+            "htmlSnippet": "Perfusionist \u00b7 Worked as a <b>Assistant</b>-<b>Teacher</b> for Academic Year 2016 to 2018 in A.I.E.S (All <b>India Education</b> Society High <b>School</b>) Ghatkopar (Asalpha) in&nbsp;...",
+            "formattedUrl": "https://in.linkedin.com/in/shabnoor-shaikh-080502226",
+            "htmlFormattedUrl": "https://in.linkedin.com/in/shabnoor-shaikh-080502226",
+            "pagemap": {
+                "cse_thumbnail": [
+                    {
+                        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo-UVOcN1TxEMK7iBPrMH-wzgpwnfSwlDF-dQvFr54_XBpMIJKkc0NMmET&s",
+                        "width": "200",
+                        "height": "200"
+                    }
+                ],
+                "ProfilePage": [
+                    {}
+                ],
+                "metatags": [
+                    {
+                        "og:image": "https://media.licdn.com/dms/image/v2/D4D03AQFTaQFiXWo0kQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1728296188219?e=2147483647&v=beta&t=iWN_WVd_dUxI2ufmnJo_qZpXqp5Q0KvbcdYcMONJxzY",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://in.linkedin.com/in/shabnoor-shaikh-080502226",
+                        "og:description": "Perfusionist \u00b7 Worked as a Assistant-Teacher for Academic Year 2016 to 2018 in A.I.E.S (All India Education Society High School) Ghatkopar (Asalpha) in Primary Section. I Std. All subjects.2.6 year experience.\n\nTaking private tuitions from II Std to S.S.C and subjects were Science, English, Math\u2019s, Hindi, Marathi.\n\nWorked as a Assistant-Teacher Secondary Section for Ideal High School Powai for The Academic Year 2014-15.(1yr)\n\n Worked  as a Teacher for Al- Salam English School Powai Primary Section. IInd Std. English, Science, Maths. For the Academic Year 2015-2016 (1yr). \u00b7 Experience: Theresa High School \u00b7 Education: University of Mumbai \u00b7 Location: 400072 \u00b7 69 connections on LinkedIn. View Shabnoor Shaikh\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/cx1lliooyx2mt58pbjo4d4t6e",
+                        "twitter:image": "https://media.licdn.com/dms/image/v2/D4D03AQFTaQFiXWo0kQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1728296188219?e=2147483647&v=beta&t=iWN_WVd_dUxI2ufmnJo_qZpXqp5Q0KvbcdYcMONJxzY",
+                        "profile:last_name": "Shaikh",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Shabnoor",
+                        "og:type": "profile",
+                        "twitter:title": "Shabnoor Shaikh - Teaching Assistant - Theresa High School | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Shabnoor Shaikh - Teaching Assistant - Theresa High School | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://in.linkedin.com/in/shabnoor-shaikh-080502226",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "Perfusionist \u00b7 Worked as a Assistant-Teacher for Academic Year 2016 to 2018 in A.I.E.S (All India Education Society High School) Ghatkopar (Asalpha) in Primary Section. I Std. All subjects.2.6 year experience.\n\nTaking private tuitions from II Std to S.S.C and subjects were Science, English, Math\u2019s, Hindi, Marathi.\n\nWorked as a Assistant-Teacher Secondary Section for Ideal High School Powai for The Academic Year 2014-15.(1yr)\n\n Worked  as a Teacher for Al- Salam English School Powai Primary Section. IInd Std. English, Science, Maths. For the Academic Year 2015-2016 (1yr). \u00b7 Experience: Theresa High School \u00b7 Education: University of Mumbai \u00b7 Location: 400072 \u00b7 69 connections on LinkedIn. View Shabnoor Shaikh\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/4z28ov3akhnpdu4wp0jesv54h",
+                        "og:url": "https://in.linkedin.com/in/shabnoor-shaikh-080502226",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "cse_image": [
+                    {
+                        "src": "https://media.licdn.com/dms/image/v2/D4D03AQFTaQFiXWo0kQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1728296188219?e=2147483647&v=beta&t=iWN_WVd_dUxI2ufmnJo_qZpXqp5Q0KvbcdYcMONJxzY"
+                    }
+                ]
+            }
+        },
+        {
+            "kind": "customsearch#result",
+            "title": "Sarfraj Fency - Teaching Assistant - Indian Institute of Science ...",
+            "htmlTitle": "Sarfraj Fency - <b>Teaching Assistant</b> - <b>Indian</b> Institute of Science ...",
+            "link": "https://in.linkedin.com/in/sarfrajfency",
+            "displayLink": "in.linkedin.com",
+            "snippet": "Sarfraj Fency. PhD at IISER Kolkata | Open Quantum Systems | Science Communicator. Indian Institute of Science Education & Research (IISER), Kolkata\u00a0...",
+            "htmlSnippet": "Sarfraj Fency. PhD at IISER Kolkata | Open Quantum Systems | Science Communicator. <b>Indian</b> Institute of Science <b>Education</b> &amp; Research (IISER), Kolkata&nbsp;...",
+            "formattedUrl": "https://in.linkedin.com/in/sarfrajfency",
+            "htmlFormattedUrl": "https://in.linkedin.com/in/sarfrajfency",
+            "pagemap": {
+                "cse_thumbnail": [
+                    {
+                        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFTc-DSEbad-qBo29YBxQEUqkmNp225vplRnTwttfB16r9_BifFw820Sg&s",
+                        "width": "200",
+                        "height": "200"
+                    }
+                ],
+                "ProfilePage": [
+                    {}
+                ],
+                "metatags": [
+                    {
+                        "og:image": "https://media.licdn.com/dms/image/v2/D4D03AQGAUA80UGId6Q/profile-displayphoto-shrink_200_200/B4DZact8ZdH0AY-/0/1746386012567?e=2147483647&v=beta&t=sK6sRWc9TAmVaSaaUyOJ7MPA_nqBjbgmCPpDjZ3B_C4",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://in.linkedin.com/in/sarfrajfency",
+                        "og:description": "PhD at IISER Kolkata | Open Quantum Systems | Science Communicator \u00b7 I am a quantum researcher and problem solver, driven by the challenge of making quantum technologies more efficient and scalable. \n\nAs a PhD candidate at IISER Kolkata, I specialize in open quantum systems and quantum control, developing strategies to optimize quantum operations in the presence of decoherence. \n\nMy research has led to high-fidelity quantum control protocols using the GRAPE algorithm and insights into optimal parameter regimes for quantum state evolution\u2014both critical for advancing quantum computing and quantum sensing.\n\nWith 4+ years of research experience, I have built expertise in quantum mechanics, optimal control, and quantum computing while also excelling in computational tools like Julia, and Mathematica. \n\nMy work has been recognized with the Best Presentation Award at Presidency University, and I actively contribute to the scientific community through teaching, mentoring, and outreach.\n\nI believe that the next rev",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/coquaw2cudxs4ux1s51aesui5",
+                        "twitter:image": "https://media.licdn.com/dms/image/v2/D4D03AQGAUA80UGId6Q/profile-displayphoto-shrink_200_200/B4DZact8ZdH0AY-/0/1746386012567?e=2147483647&v=beta&t=sK6sRWc9TAmVaSaaUyOJ7MPA_nqBjbgmCPpDjZ3B_C4",
+                        "profile:last_name": "Fency",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Sarfraj",
+                        "og:type": "profile",
+                        "twitter:title": "Sarfraj Fency - Teaching Assistant - Indian Institute of Science Education &amp; Research (IISER), Kolkata | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Sarfraj Fency - Teaching Assistant - Indian Institute of Science Education &amp; Research (IISER), Kolkata | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://in.linkedin.com/in/sarfrajfency",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "PhD at IISER Kolkata | Open Quantum Systems | Science Communicator \u00b7 I am a quantum researcher and problem solver, driven by the challenge of making quantum technologies more efficient and scalable. \n\nAs a PhD candidate at IISER Kolkata, I specialize in open quantum systems and quantum control, developing strategies to optimize quantum operations in the presence of decoherence. \n\nMy research has led to high-fidelity quantum control protocols using the GRAPE algorithm and insights into optimal parameter regimes for quantum state evolution\u2014both critical for advancing quantum computing and quantum sensing.\n\nWith 4+ years of research experience, I have built expertise in quantum mechanics, optimal control, and quantum computing while also excelling in computational tools like Julia, and Mathematica. \n\nMy work has been recognized with the Best Presentation Award at Presidency University, and I actively contribute to the scientific community through teaching, mentoring, and outreach.\n\nI believe that the next rev",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/3kbmdc33ogmpo0bs8dolr9yre",
+                        "og:url": "https://in.linkedin.com/in/sarfrajfency",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "cse_image": [
+                    {
+                        "src": "https://media.licdn.com/dms/image/v2/D4D03AQGAUA80UGId6Q/profile-displayphoto-shrink_200_200/B4DZact8ZdH0AY-/0/1746386012567?e=2147483647&v=beta&t=sK6sRWc9TAmVaSaaUyOJ7MPA_nqBjbgmCPpDjZ3B_C4"
+                    }
+                ]
+            }
+        },
+        {
+            "kind": "customsearch#result",
+            "title": "Chandrakala Ghosh - Teaching Assistant - Indian Institute of ...",
+            "htmlTitle": "Chandrakala Ghosh - <b>Teaching Assistant</b> - <b>Indian</b> Institute of ...",
+            "link": "https://in.linkedin.com/in/chandrakala-ghosh",
+            "displayLink": "in.linkedin.com",
+            "snippet": "Chandrakala Ghosh. PhD scholar, English Lit @ IIT Dhanbad. A researcher on most days. Indian Institute of Technology (Indian School of Mines)\u00a0...",
+            "htmlSnippet": "Chandrakala Ghosh. PhD scholar, English Lit @ IIT Dhanbad. A researcher on most days. <b>Indian</b> Institute of Technology (<b>Indian School</b> of Mines)&nbsp;...",
+            "formattedUrl": "https://in.linkedin.com/in/chandrakala-ghosh",
+            "htmlFormattedUrl": "https://in.linkedin.com/in/chandrakala-ghosh",
+            "pagemap": {
+                "cse_thumbnail": [
+                    {
+                        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTFKTNlwQkY1hE3q_2Pi2rn2RAbBCFbSksWaT5b2P_i2TIQqTejfD8lkM&s",
+                        "width": "200",
+                        "height": "200"
+                    }
+                ],
+                "metatags": [
+                    {
+                        "og:image": "https://media.licdn.com/dms/image/v2/D4D03AQH8hG5cPP6xdw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1720896399146?e=2147483647&v=beta&t=LG1b6jvo6Ly_3rD2CJBcxK30jMPolz_xEkrdlB137ps",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://in.linkedin.com/in/chandrakala-ghosh",
+                        "og:description": "PhD scholar, English Lit @ IIT Dhanbad. \nA researcher on most days. \u00b7 I am currently a PhD scholar in the Department of Humanities and Social Sciences, IIT (ISM) Dhanbad. Previously, I have worked as a Guest Faculty of English, at the Department of English, Kidderpore College (affl. to University of Calcutta). \n(A bit more info): A trained Hindustani classical vocalist, with an avid interest and performer of Bengali theatre. A procrastinating reader. I have more unfinished books than finished ones in my bookshelves. I like to write poetry when hit by inspiration. I can play the ukulele a bit. \u00b7 Experience: Indian Institute of Technology (Indian School of Mines), Dhanbad \u00b7 Education: Indian Institute of Technology (Indian School of Mines), Dhanbad \u00b7 Location: Kolkata \u00b7 500+ connections on LinkedIn. View Chandrakala Ghosh\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/d024ltvhynt7j1oct8ctk47np",
+                        "twitter:image": "https://media.licdn.com/dms/image/v2/D4D03AQH8hG5cPP6xdw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1720896399146?e=2147483647&v=beta&t=LG1b6jvo6Ly_3rD2CJBcxK30jMPolz_xEkrdlB137ps",
+                        "profile:last_name": "Ghosh",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Chandrakala",
+                        "og:type": "profile",
+                        "twitter:title": "Chandrakala Ghosh - Teaching Assistant - Indian Institute of Technology (Indian School of Mines), Dhanbad | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Chandrakala Ghosh - Teaching Assistant - Indian Institute of Technology (Indian School of Mines), Dhanbad | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://in.linkedin.com/in/chandrakala-ghosh",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "PhD scholar, English Lit @ IIT Dhanbad. \nA researcher on most days. \u00b7 I am currently a PhD scholar in the Department of Humanities and Social Sciences, IIT (ISM) Dhanbad. Previously, I have worked as a Guest Faculty of English, at the Department of English, Kidderpore College (affl. to University of Calcutta). \n(A bit more info): A trained Hindustani classical vocalist, with an avid interest and performer of Bengali theatre. A procrastinating reader. I have more unfinished books than finished ones in my bookshelves. I like to write poetry when hit by inspiration. I can play the ukulele a bit. \u00b7 Experience: Indian Institute of Technology (Indian School of Mines), Dhanbad \u00b7 Education: Indian Institute of Technology (Indian School of Mines), Dhanbad \u00b7 Location: Kolkata \u00b7 500+ connections on LinkedIn. View Chandrakala Ghosh\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/ev3rrqp7pxz92prstldrycla5",
+                        "og:url": "https://in.linkedin.com/in/chandrakala-ghosh",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "cse_image": [
+                    {
+                        "src": "https://media.licdn.com/dms/image/v2/D4D03AQH8hG5cPP6xdw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1720896399146?e=2147483647&v=beta&t=LG1b6jvo6Ly_3rD2CJBcxK30jMPolz_xEkrdlB137ps"
+                    }
+                ],
+                "Person": [
+                    {}
+                ]
+            }
+        },
+        {
+            "kind": "customsearch#result",
+            "title": "Anurag Bhattacharya - Teaching Assistant - Indian Institute of ...",
+            "htmlTitle": "Anurag Bhattacharya - <b>Teaching Assistant</b> - <b>Indian</b> Institute of ...",
+            "link": "https://in.linkedin.com/in/anurag238",
+            "displayLink": "in.linkedin.com",
+            "snippet": "Student at Indian Institute of Science Education & Research (IISER), Kolkata \u00b7 I am a dedicated chemistry undergraduate currently pursuing a master's thesis\u00a0...",
+            "htmlSnippet": "Student at <b>Indian</b> Institute of Science <b>Education</b> &amp; Research (IISER), Kolkata \u00b7 I am a dedicated chemistry undergraduate currently pursuing a master&#39;s thesis&nbsp;...",
+            "formattedUrl": "https://in.linkedin.com/in/anurag238",
+            "htmlFormattedUrl": "https://in.linkedin.com/in/anurag238",
+            "pagemap": {
+                "cse_thumbnail": [
+                    {
+                        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsILd1Xkp5IzMYzDimui95_6CNm-iIduw8WsTc2b8odDOvgCiVKi9y_6Tg&s",
+                        "width": "200",
+                        "height": "200"
+                    }
+                ],
+                "ProfilePage": [
+                    {}
+                ],
+                "metatags": [
+                    {
+                        "og:image": "https://media.licdn.com/dms/image/v2/D4D03AQEMYC7qMGZCnQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1722954067865?e=2147483647&v=beta&t=Gtvum29gf1w0MQwklzJesE_ufuDPnskxkTQR-C0flHw",
+                        "twitter:card": "summary",
+                        "linkedin:pagetag": "openToProvider",
+                        "platform-worker": "https://static.licdn.com/aero-v1/sc/h/7nirg34a8ey4y2l4rw7xgwxx4",
+                        "al:android:package": "com.linkedin.android",
+                        "bingbot": "nocache",
+                        "locale": "en_US",
+                        "al:ios:url": "https://in.linkedin.com/in/anurag238",
+                        "og:description": "Student at Indian Institute of Science Education &amp; Research (IISER), Kolkata \u00b7 I am a dedicated chemistry undergraduate currently pursuing a master\u2019s thesis in computational chemistry. I am driven by a deep curiosity about the molecular world and its applications. My academic and research experiences have provided me with a comprehensive foundation in both theoretical and practical aspects of chemistry, emphasizing the integration of computational methods to solve complex chemical problems. \u00b7 Experience: Indian Institute of Science Education &amp; Research (IISER), Kolkata \u00b7 Education: Indian Institute of Science Education &amp; Research (IISER), Kolkata \u00b7 Location: West Bengal \u00b7 500+ connections on LinkedIn. View Anurag Bhattacharya\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "al:ios:app_store_id": "288429040",
+                        "platform": "https://static.licdn.com/aero-v1/sc/h/d024ltvhynt7j1oct8ctk47np",
+                        "twitter:image": "https://media.licdn.com/dms/image/v2/D4D03AQEMYC7qMGZCnQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1722954067865?e=2147483647&v=beta&t=Gtvum29gf1w0MQwklzJesE_ufuDPnskxkTQR-C0flHw",
+                        "profile:last_name": "Bhattacharya",
+                        "twitter:site": "@Linkedin",
+                        "litmsprofilename": "public-profile-frontend",
+                        "profile:first_name": "Anurag",
+                        "og:type": "profile",
+                        "twitter:title": "Anurag Bhattacharya - Teaching Assistant - Indian Institute of Science Education &amp; Research (IISER), Kolkata | LinkedIn",
+                        "al:ios:app_name": "LinkedIn",
+                        "og:title": "Anurag Bhattacharya - Teaching Assistant - Indian Institute of Science Education &amp; Research (IISER), Kolkata | LinkedIn",
+                        "pagekey": "public_profile_v3_mobile",
+                        "al:android:url": "https://in.linkedin.com/in/anurag238",
+                        "viewport": "width=device-width, initial-scale=1.0",
+                        "twitter:description": "Student at Indian Institute of Science Education &amp; Research (IISER), Kolkata \u00b7 I am a dedicated chemistry undergraduate currently pursuing a master\u2019s thesis in computational chemistry. I am driven by a deep curiosity about the molecular world and its applications. My academic and research experiences have provided me with a comprehensive foundation in both theoretical and practical aspects of chemistry, emphasizing the integration of computational methods to solve complex chemical problems. \u00b7 Experience: Indian Institute of Science Education &amp; Research (IISER), Kolkata \u00b7 Education: Indian Institute of Science Education &amp; Research (IISER), Kolkata \u00b7 Location: West Bengal \u00b7 500+ connections on LinkedIn. View Anurag Bhattacharya\u2019s profile on LinkedIn, a professional community of 1 billion members.",
+                        "ubba": "https://static.licdn.com/aero-v1/sc/h/ev3rrqp7pxz92prstldrycla5",
+                        "og:url": "https://in.linkedin.com/in/anurag238",
+                        "al:android:app_name": "LinkedIn"
+                    }
+                ],
+                "cse_image": [
+                    {
+                        "src": "https://media.licdn.com/dms/image/v2/D4D03AQEMYC7qMGZCnQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1722954067865?e=2147483647&v=beta&t=Gtvum29gf1w0MQwklzJesE_ufuDPnskxkTQR-C0flHw"
+                    }
+                ]
+            }
+        }
+    ]
+}
